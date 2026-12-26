@@ -12,10 +12,10 @@
 
 **Operation Automation Engineer @ Blitz** · Bengaluru, India
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=8BC34A&center=true&vCenter=true&width=620&lines=Building+the+systems+behind+last-mile+delivery;Full-stack+tools+%E2%80%A2+Serverless+on+AWS;Airflow+pipelines+%E2%80%A2+Event-driven+services;Code+that+delivers." alt="Typing intro" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=529EFA&center=true&vCenter=true&width=620&lines=Building+the+systems+behind+last-mile+delivery;Full-stack+tools+%E2%80%A2+Serverless+on+AWS;Airflow+pipelines+%E2%80%A2+Event-driven+services;Code+that+delivers." alt="Typing intro" /></a>
 
 <a href="https://www.linkedin.com/in/sanket-choudhary-2030a819b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:sanket.choudhary@blitznow.in"><img src="https://img.shields.io/badge/Email-sanket.choudhary@blitznow.in-C6F25A?style=for-the-badge&logo=gmail&logoColor=C6F25A&labelColor=0B0F0D" alt="Email" /></a>
+<a href="mailto:sanket.choudhary@blitznow.in"><img src="https://img.shields.io/badge/Email-sanket.choudhary@blitznow.in-529EFA?style=for-the-badge&logo=gmail&logoColor=529EFA&labelColor=0B0F0D" alt="Email" /></a>
 
 </div>
 
@@ -23,7 +23,7 @@
 
 ### About me
 
-<img src="coding-v3.svg" alt="Developer coding with coffee" width="430" align="left" />
+<img src="coding-v4.svg" alt="Developer with coffee, a MacBook, two monitors joined like an open book, Claude AI and a small robot" width="430" align="left" />
 
 ```python
 class Sanket:
@@ -36,6 +36,19 @@ class Sanket:
 ```
 
 <br clear="left" />
+
+---
+
+### Projects and architecture
+
+<p align="center">
+  <img src="project-rider-retention.svg" alt="Rider Retention Platform. Call list, AI call, ticket, telecaller. About 32% of inactive riders came back." width="390" />
+  <img src="project-fraud-verification.svg" alt="Fraud Verification. Failed delivery to SQS to Lambda, then a pincode verifier and an address verifier. Genuine claims close automatically; about 7% are flagged and sent to a calling partner." width="390" />
+  <img src="project-kaptaan-mcp.svg" alt="Kaptaan Leads MCP. AI agent calls MCP server tools: claim lead, pre-send check, log contact, update outcome, release claim." width="390" />
+  <img src="project-aws-airflow.svg" alt="AWS + Airflow Automation. Airflow DAG to S3 to Plivo; lead event to SQS to Lambda to Futwork, with call outcomes synced back." width="390" />
+  <a href="https://sanket-blitz.github.io/web_app-design-Blitz/"><img src="project-fulfillment-os.svg" alt="Blitz Fulfillment OS. Map of a delivery going from store to door." width="390" /></a>
+  <img src="project-call-masking.svg" alt="Roster-Based Call Masking. Agent and customer connect through a masked number that expires on its own." width="390" />
+</p>
 
 ---
 
@@ -54,6 +67,12 @@ class Sanket:
   <img src="https://img.shields.io/badge/Plivo-4A4A4A?style=flat-square" alt="Plivo" />
   <img src="https://img.shields.io/badge/Fyno-4A4A4A?style=flat-square" alt="Fyno" />
 </p>
+
+---
+
+### Experience
+
+<img src="journey.svg" alt="Product Support Intern, January 2025. Lead, Product Support, August 2025. Operation Automation Engineer, August 2026 to now." width="100%" />
 
 ---
 

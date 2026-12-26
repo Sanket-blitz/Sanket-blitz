@@ -42,7 +42,7 @@ jobs:
 
           W, H = 860, 280
           PAD_L, PAD_R, PAD_T, PAD_B = 56, 28, 64, 44
-          BG, GRID, MUTED, TEXT, ACCENT = "#0B0F0D", "#1C2420", "#7F8981", "#ECEFE9", "#C6F25A"
+          BG, GRID, MUTED, TEXT, ACCENT = "#0B0D0F", "#1C2024", "#7E838A", "#E9ECEF", "#529EFA"
 
 
           def fetch_days():
